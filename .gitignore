@@ -1,0 +1,10 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos de entorno
+.env
